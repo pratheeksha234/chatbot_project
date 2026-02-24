@@ -1,0 +1,18 @@
+# Virtual environment
+Chatbot/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# System files
+.DS_Store
+Thumbs.db
+
+*.h5
+*.keras
+*.pkl

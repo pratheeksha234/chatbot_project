@@ -1,0 +1,72 @@
+{
+  "intents": [
+    {
+      "tag": "greeting",
+      "patterns": [
+        "Hi there",
+        "How are you",
+        "Is anyone there?",
+        "Hey",
+        "Hi",
+        "Hello",
+        "Good day"
+      ],
+      "responses": [
+        "Hello!",
+        "Good to see you again!",
+        "Hi there, how can I help you?"
+      ],
+      "context": [""]
+    },
+    {
+      "tag": "goodbye",
+      "patterns": [
+        "Bye",
+        "See you later",
+        "Goodbye",
+        "Nice chatting to you",
+        "I am leaving"
+      ],
+      "responses": [
+        "See you!",
+        "Have a nice day!",
+        "Bye! Come back again soon."
+      ],
+      "context": [""]
+    },
+    {
+      "tag": "thanks",
+      "patterns": [
+        "Thanks",
+        "Thank you",
+        "That's helpful",
+        "Awesome, thanks",
+        "Thanks for helping me"
+      ],
+      "responses": [
+        "My pleasure!",
+        "You're Welcome!",
+        "Anytime!"
+      ],
+      "context": [""]
+    },
+    {
+      "tag": "query",
+      
+      "patterns": [
+        "Tell me about big bang",
+        "Explain big bang",
+        "What is big bang?",
+        "Describe big bang theory",
+        "How did universe begin?",
+        "Big bang explanation",
+        "Origin of universe"],
+      "responses": [
+        "The Big Bang theory is the prevailing cosmological model explaining the origin of the universe.",
+        "The Big Bang describes how the universe expanded from an extremely hot and dense state.",
+        "According to the Big Bang theory, the universe began around 13.8 billion years ago."
+      ],
+      "context": [""]
+    }
+  ]
+}
